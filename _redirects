@@ -1,2 +1,2 @@
-# Redirect all routes to index.php for PHP routing
-/*    /index.php   200
+# Redirect all routes to index.html for static site
+/*    /index.html   200
