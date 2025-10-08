@@ -18,6 +18,12 @@ A simple yet elegant restaurant website that enables customers to browse the men
 - **CSS**: Styling and responsive design
 - **HTML**: Website structure and content
 
+## Netlify Deployment
+
+This project includes configuration files for easy deployment to Netlify:
+- `netlify.toml` - Build and redirect configuration
+- `_redirects` - URL routing rules
+- `DatabaseConnection_netlify.php` - Cloud database configuration
 
 ## Installation
 
@@ -38,7 +44,6 @@ Create your own database based on the configurations:
 - View and process incoming orders
 - Update order status
 - Manage user accounts
-
 
 ## Future Enhancements
 
